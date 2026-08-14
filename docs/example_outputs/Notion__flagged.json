@@ -1,0 +1,44 @@
+{
+  "output": {
+    "company_name": "Notion",
+    "talking_points": [
+      {
+        "point": "Notion has expanded aggressively beyond personal productivity into enterprise, which typically brings pressure to demonstrate ROI, streamline admin, and integrate with a growing stack of tools \u2014 challenges our platform is built to address.",
+        "why_it_matters": "Enterprise expansion creates new pain points around governance, security, and workflow complexity that weren't priorities when Notion was primarily a consumer/SMB tool.",
+        "confidence": "confident"
+      },
+      {
+        "point": "Notion's AI features (Notion AI) signal that the company is investing heavily in embedding intelligence into the workspace \u2014 teams evaluating or scaling AI workflows often need supporting infrastructure around data quality, access control, or compliance.",
+        "why_it_matters": "AI feature adoption inside a product like Notion often surfaces adjacent needs in the broader data and security stack that Notion itself doesn't solve.",
+        "confidence": "confident"
+      },
+      {
+        "point": "Notion competes in a crowded market against Confluence, Coda, and Microsoft Loop, meaning their teams are likely under pressure to differentiate quickly and ship new capabilities \u2014 speed and tooling efficiency matter.",
+        "why_it_matters": "Competitive pressure shortens the window for internal teams to deliver, making productivity and developer tooling a high-priority conversation.",
+        "confidence": "confident"
+      },
+      {
+        "point": "As a company that sells collaboration software, Notion's internal teams almost certainly dogfood their own product heavily \u2014 which means any external tool they adopt needs to integrate cleanly with Notion's own workflows.",
+        "why_it_matters": "Leading with integration compatibility signals you've done your homework and removes a common objection before it's raised.",
+        "confidence": "confident"
+      },
+      {
+        "point": "Notion has grown its user base substantially across a wide range of company sizes and industries, which creates internal complexity around template governance, permissions, and knowledge management at scale.",
+        "why_it_matters": "Rapid user growth without proportional investment in governance tooling is a known pain point for platforms like Notion \u2014 it's a credible and timely angle.",
+        "confidence": "confident"
+      }
+    ],
+    "suggested_opener": "Hi [Name] \u2014 I noticed Notion has been pushing hard into enterprise and recently leaning into AI features. I work with a lot of fast-growing SaaS companies navigating that same transition from PLG to enterprise-ready, and there are a couple of specific challenges that tend to surface at that stage \u2014 would it be worth 15 minutes to see if any of them resonate with what your team is dealing with?"
+  },
+  "metrics": {
+    "tier": "baseline",
+    "variant": "flagged",
+    "company": "Notion",
+    "model": "claude-sonnet-4-6",
+    "latency_s": 14.434,
+    "input_tokens": 847,
+    "output_tokens": 532,
+    "cost_usd": 0.010521,
+    "timestamp": "2026-08-14T20:18:36.995958+00:00"
+  }
+}
