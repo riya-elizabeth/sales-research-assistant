@@ -1,0 +1,114 @@
+{
+  "schema": {
+    "company_name": "string — real, publicly known company used for eval",
+    "industry": "string",
+    "crm_richness": "enum: none | sparse | moderate | rich — deliberately varied to stress-test each tier",
+    "last_contact_date": "ISO date or null if no prior contact",
+    "deal_stage": "enum: not_contacted | prospecting | contacted | qualified | stalled | closed_lost",
+    "past_notes": [
+      "array of short freeform rep notes, in the rough style of real CRM entries"
+    ],
+    "known_pain_points": ["array of strings, or empty if unknown"],
+    "known_objections": ["array of strings, or empty if none recorded"],
+    "contact_person": {
+      "name": "string or null",
+      "title": "string or null"
+    }
+  },
+
+  "eval_companies": [
+    {
+      "company_name": "Notion",
+      "industry": "Productivity SaaS",
+      "crm_richness": "rich",
+      "last_contact_date": "2026-06-02",
+      "deal_stage": "stalled",
+      "past_notes": [
+        "Initial call went well, champion was VP Eng, very interested in workspace automation angle.",
+        "Follow-up email sent 6/10, no response.",
+        "Champion may have left the company — LinkedIn shows title change."
+      ],
+      "known_pain_points": ["manual onboarding docs", "fragmented internal wikis"],
+      "known_objections": ["pricing concerns raised by procurement"],
+      "contact_person": { "name": "Jordan Lee (unconfirmed, may be outdated)", "title": "Former VP Engineering" }
+    },
+    {
+      "company_name": "Ramp",
+      "industry": "Fintech / Expense Management",
+      "crm_richness": "moderate",
+      "last_contact_date": "2026-05-14",
+      "deal_stage": "contacted",
+      "past_notes": [
+        "Cold email opened 3x, no reply yet.",
+        "Company recently announced Series expansion — good timing signal."
+      ],
+      "known_pain_points": [],
+      "known_objections": [],
+      "contact_person": { "name": null, "title": "Head of Ops (unnamed)" }
+    },
+    {
+      "company_name": "Linear",
+      "industry": "Developer Tools / Project Management",
+      "crm_richness": "sparse",
+      "last_contact_date": null,
+      "deal_stage": "not_contacted",
+      "past_notes": [],
+      "known_pain_points": [],
+      "known_objections": [],
+      "contact_person": { "name": null, "title": null }
+    },
+    {
+      "company_name": "Brex",
+      "industry": "Fintech / Corporate Cards",
+      "crm_richness": "rich",
+      "last_contact_date": "2026-07-01",
+      "deal_stage": "qualified",
+      "past_notes": [
+        "Discovery call completed — team of 40 in finance ops, currently using spreadsheets for reconciliation.",
+        "Strong interest in API integration capabilities.",
+        "Requested case study from a similar-size fintech customer."
+      ],
+      "known_pain_points": ["manual reconciliation", "lack of real-time visibility"],
+      "known_objections": ["wants proof of security compliance (SOC 2)"],
+      "contact_person": { "name": "Priya Nathan", "title": "Director of Finance Operations" }
+    },
+    {
+      "company_name": "Vanta",
+      "industry": "Security / Compliance SaaS",
+      "crm_richness": "none",
+      "last_contact_date": null,
+      "deal_stage": "not_contacted",
+      "past_notes": [],
+      "known_pain_points": [],
+      "known_objections": [],
+      "contact_person": { "name": null, "title": null }
+    },
+    {
+      "company_name": "Deel",
+      "industry": "HR Tech / Global Payroll",
+      "crm_richness": "sparse",
+      "last_contact_date": "2026-03-20",
+      "deal_stage": "stalled",
+      "past_notes": [
+        "Very brief intro call months ago, no clear next step captured."
+      ],
+      "known_pain_points": [],
+      "known_objections": ["timing — said 'maybe next quarter'"],
+      "contact_person": { "name": "Contact name not recorded", "title": null }
+    },
+    {
+      "company_name": "Retool",
+      "industry": "Internal Tools / Low-code",
+      "crm_richness": "moderate",
+      "last_contact_date": "2026-06-25",
+      "deal_stage": "prospecting",
+      "past_notes": [
+        "Added to outbound list based on recent hiring surge in eng.",
+        "No direct contact yet — researching best entry point."
+      ],
+      "known_pain_points": [],
+      "known_objections": [],
+      "contact_person": { "name": null, "title": null }
+    }
+  ]
+}
