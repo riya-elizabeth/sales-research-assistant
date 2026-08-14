@@ -1,0 +1,44 @@
+{
+  "output": {
+    "company_name": "Notion",
+    "talking_points": [
+      {
+        "point": "Notion has scaled to millions of users and thousands of business customers \u2014 at that stage, even small inefficiencies in internal workflows or tooling compound fast across teams.",
+        "why_it_matters": "Speaks directly to the operational challenges that come with hypergrowth, making the prospect think about pain they're likely already feeling.",
+        "confidence": null
+      },
+      {
+        "point": "Notion positions itself as an 'all-in-one workspace,' which means your team is probably managing a complex ecosystem of integrations \u2014 and any friction there directly undermines your core product promise.",
+        "why_it_matters": "Ties the prospect's own brand narrative back to a potential pain point, making it feel relevant rather than generic.",
+        "confidence": null
+      },
+      {
+        "point": "With the recent push into Notion AI, you're clearly investing heavily in product velocity \u2014 teams that ship fast tend to outgrow their operational processes just as quickly.",
+        "why_it_matters": "Shows awareness of Notion's current strategic priorities and frames the conversation around where they're headed, not just where they are.",
+        "confidence": null
+      },
+      {
+        "point": "Notion serves both individual users and large enterprise accounts like Figma and Pixar \u2014 bridging that PLG-to-enterprise motion is one of the hardest GTM challenges, and it's where a lot of revenue gets left on the table.",
+        "why_it_matters": "Demonstrates understanding of Notion's specific go-to-market complexity, which earns credibility with a savvy buyer.",
+        "confidence": null
+      },
+      {
+        "point": "Your team is building tools to help other companies get organized \u2014 it's worth a quick conversation to see if there's an ironic gap in how your own revenue or ops workflows are structured.",
+        "why_it_matters": "A light, self-aware angle that's disarming and memorable, especially for a company whose brand is built on organization and clarity.",
+        "confidence": null
+      }
+    ],
+    "suggested_opener": "Hey [Name] \u2014 given Notion's push into AI and enterprise, I imagine keeping internal teams as organized as your product promises externally is its own challenge. Worth a 15-minute conversation?"
+  },
+  "metrics": {
+    "tier": "baseline",
+    "variant": "naive",
+    "company": "Notion",
+    "model": "claude-sonnet-4-6",
+    "latency_s": 13.318,
+    "input_tokens": 759,
+    "output_tokens": 468,
+    "cost_usd": 0.009297,
+    "timestamp": "2026-08-14T20:18:11.158632+00:00"
+  }
+}

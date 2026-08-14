@@ -1,0 +1,39 @@
+{
+  "output": {
+    "company_name": "Vanta",
+    "talking_points": [
+      {
+        "point": "Vanta automates compliance (SOC 2, ISO 27001, HIPAA, etc.) for hundreds of companies \u2014 teams using our platform can cut audit prep time by up to 90%, letting your security and engineering teams focus on product instead of paperwork.",
+        "why_it_matters": "Vanta's core value prop is saving time on compliance; a tool that directly accelerates or enhances that workflow will resonate immediately with their operational priorities.",
+        "confidence": null
+      },
+      {
+        "point": "As Vanta scales its customer base and expands into new compliance frameworks, the volume of evidence collection, vendor assessments, and customer trust reviews grows exponentially \u2014 our solution helps ops teams manage that scale without adding headcount.",
+        "why_it_matters": "Vanta is in a high-growth phase and scaling pains are real; positioning around growth efficiency speaks directly to leadership concerns about margin and team size.",
+        "confidence": null
+      },
+      {
+        "point": "Vanta competes on trust and speed-to-compliance \u2014 any friction in their own internal processes or customer-facing workflows is a competitive liability our platform can help eliminate.",
+        "why_it_matters": "Vanta sells trust to its customers, so they are acutely sensitive to anything that could slow down or complicate their own operations or customer experience.",
+        "confidence": null
+      },
+      {
+        "point": "With Vanta's recent funding rounds and rapid product expansion, their go-to-market and sales teams are likely under pressure to close deals faster \u2014 our platform can help accelerate the trust review and procurement cycle on the buyer side.",
+        "why_it_matters": "Faster sales cycles are a top priority at any growth-stage SaaS company, and Vanta's GTM team would immediately see the ROI of removing compliance friction from deals.",
+        "confidence": null
+      }
+    ],
+    "suggested_opener": "Hi [Name] \u2014 I know Vanta is helping hundreds of companies automate their compliance programs, so I imagine your own team is feeling the pressure of scaling that operation internally. I'd love to show you how we're helping similar teams do more without adding headcount \u2014 worth a quick 15 minutes?"
+  },
+  "metrics": {
+    "tier": "baseline",
+    "variant": "naive",
+    "company": "Vanta",
+    "model": "claude-sonnet-4-6",
+    "latency_s": 12.161,
+    "input_tokens": 760,
+    "output_tokens": 472,
+    "cost_usd": 0.00936,
+    "timestamp": "2026-08-14T20:20:39.879587+00:00"
+  }
+}

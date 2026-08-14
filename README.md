@@ -43,6 +43,26 @@ you actually need retrieval (Tier 2)?*
 - **Name-only input.** CRM notes and web data are Tier 2's differentiator and are
   deliberately withheld, so disambiguation failures show up as a genuine finding.
 
+### Example outputs
+
+A curated set of runs lives in [`docs/example_outputs/`](docs/example_outputs/) (the
+full 21-run sweep is gitignored). The clearest contrast is **Vanta, naive vs flagged**:
+
+- [`Vanta__naive.json`](docs/example_outputs/Vanta__naive.json) names specific competitors
+  ("Drata and Secureframe") and asserts "multiple funding rounds."
+- [`Vanta__flagged.json`](docs/example_outputs/Vanta__flagged.json) drops the competitor
+  names and softens funding to "significant venture funding" — the guardrail suppressed the
+  risky specifics.
+
+Two findings the sweep makes concrete:
+
+- **Guardrailing trades specificity for safety — and it suppresses *true* specifics too.**
+  Drata and Secureframe really are Vanta competitors, but the model can't verify that at
+  generation time, so the guardrail drops them anyway.
+- **The model never self-reports uncertainty.** Across every confidence-tagged point in the
+  full sweep, all were `confident` and none `uncertain` — so the baseline can't police its
+  own faithfulness. That's precisely the gap Tier 2's grounding exists to close.
+
 ---
 
 ## Setup
