@@ -1,0 +1,6 @@
+# Tier 1 (Baseline) dependencies.
+# anthropic must be recent enough for structured outputs (client.messages.parse).
+# The repo previously had 0.28.0 installed, which is far too old — upgrade.
+anthropic>=0.69
+pydantic>=2.0
+python-dotenv>=1.0
