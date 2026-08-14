@@ -222,3 +222,7 @@ __marimo__/
 .chroma/
 chroma_db/
 .DS_Store
+
+# Generated run artifacts (Tier 1+). Comment out to commit result JSON for the
+# comparison-table writeup.
+results/
